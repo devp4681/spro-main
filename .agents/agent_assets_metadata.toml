@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "MJaEQPOsUnqbbAykkzWTz"
+uri = "file://artifacts/sustainpro/public/hero-bg.png"
+type = "image"
+title = "Industrial plant at sunrise"
+
+[[generated]]
+id = "suyemRloKRgfdiRrxPRCN"
+uri = "file://artifacts/sustainpro/public/about-bg.png"
+type = "image"
+title = "Engineers reviewing blueprints"
+
+[[generated]]
+id = "c081iE8o5Eigian4Kt_t5"
+uri = "file://artifacts/sustainpro/public/research-bg.png"
+type = "image"
+title = "Modern laboratory setup"

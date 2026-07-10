@@ -1,0 +1,407 @@
+Create a modern, professional, responsive, SEO-optimized corporate website for an engineering consultancy company focused on chemical engineering, sustainability, industrial innovation, process optimization, and digital engineering solutions.
+The website must be designed so that non-technical customers can easily manage it without coding knowledge.
+PRIMARY GOALS
+Build a website that:
+Is fully responsive for desktop, tablet, and mobile devices
+Has a professional corporate engineering appearance
+Is easy for customers/admins to modify
+Allows easy addition/removal/editing of pages
+Supports future scalability
+Is SEO-friendly
+Loads fast
+Has a clean and modern UI/UX
+Includes a CMS/admin panel
+Uses modular reusable sections/components
+
+TECHNOLOGY REQUIREMENTS
+Preferred Stack:
+Frontend: Next.js or React
+Backend/CMS: Headless CMS or easy admin panel
+Styling: Tailwind CSS
+Database: Optional (for forms/blogs)
+Hosting-ready architecture
+Recommended CMS Options:
+Strapi
+Sanity
+Contentful
+WordPress Headless
+Direct admin dashboard
+The admin should be able to:
+Add new pages
+Delete pages
+Edit text/images
+Upload brochures/PDFs
+Add blog posts
+Update services
+Manage events/workshops
+Update contact information
+Manage SEO metadata
+
+WEBSITE BRANDING
+Company Branding
+Main Brand Statement:
+ “Engineering a Greener Tomorrow”
+Professional Subtitle:
+ “Advanced Chemical Engineering, Process Optimization & Sustainable Technology Solutions”
+Taglines:
+Sustainable Engineering for Industrial Excellence
+Innovation • Optimization • Sustainability
+Smart Process Solutions for a Sustainable Future
+Engineering Innovation with Environmental Responsibility
+
+DESIGN REQUIREMENTS
+Design Style
+Minimal
+Corporate
+Scientific/technical
+Modern clean layout
+Premium engineering consultancy look
+Color Theme
+Primary Colors:
+Deep Green
+Dark Blue
+White
+Light Grey
+Typography
+Professional sans-serif fonts
+Clean readable spacing
+Strong hierarchy
+Visual Elements
+Use:
+Chemical plants
+Process simulation visuals
+Sustainable industry imagery
+Research laboratories
+Engineering workflows
+Green technology graphics
+
+REQUIRED PAGES
+1. Home Page
+Hero Section
+Headline:
+ “Engineering a Greener Tomorrow”
+Subheadline:
+ “Delivering advanced chemical engineering consultancy, process optimization, sustainability solutions, and industrial innovation services for modern industries.”
+Buttons:
+Explore Services
+Contact Us
+Homepage Sections
+Hero Banner
+About Company
+Core Services
+Industries Served
+Sustainability Commitment
+Research & Innovation
+Training Programs
+Client/Partner Logos
+Contact CTA
+Final CTA
+“Partner with us to develop efficient, innovative, and sustainable engineering solutions for the future.”
+
+2. About Us Page
+Include:
+Company introduction
+Vision
+Mission
+Leadership section
+Company values
+Sustainability commitment
+Company Introduction
+“We are a technology-driven engineering consultancy dedicated to delivering innovative, sustainable, and efficient solutions in chemical and process engineering. Our expertise spans process design, simulation, optimization, industrial R&D, sustainability, and digital engineering solutions.”
+Vision
+“To become a globally recognized engineering and technology partner for sustainable industrial transformation.”
+Mission
+“To provide innovative, efficient, and environmentally responsible engineering solutions through technical excellence, research, and industry collaboration.”
+
+3. Services Page
+Create categorized service cards with icons and expandable details.
+Service Categories
+Process Engineering & Design
+Process flow diagram development
+Process design calculations
+Equipment sizing and selection
+Process intensification
+Modeling & Simulation
+Aspen Plus/HYSYS simulation
+CFD & process modeling
+Digital process engineering
+Optimization studies
+Process Optimization & Troubleshooting
+Plant performance analysis
+Bottleneck identification
+Energy optimization
+Process troubleshooting
+Sustainability & Green Engineering
+Green chemistry solutions
+Circular economy approaches
+Carbon utilization technologies
+Sustainable process development
+Industrial R&D & Technology Evaluation
+Feasibility studies
+Technology assessment
+Pilot-scale development
+Industrial innovation support
+Training & Professional Development
+Industrial workshops
+Faculty development programs
+Technical training
+Skill enhancement programs
+
+4. Industries Served Page
+Include interactive industry cards.
+Industries:
+Chemical Industries
+Petrochemical Industries
+Pharmaceutical Industries
+Energy Sector
+Specialty Chemicals
+Environmental Engineering
+Research & Academic Institutions
+
+5. Research & Innovation Page
+Include:
+Research collaborations
+Sustainable technologies
+Green solvents & DES research
+Publications/patents
+Innovation projects
+Industrial partnerships
+Add:
+Downloadable PDFs
+Research showcase section
+Publication cards
+
+6. Software & Digital Solutions Page
+Include:
+Process simulation tools
+Modeling platforms
+Data analytics
+Digital process optimization
+Industrial dashboards
+Engineering calculations
+Optional:
+Interactive dashboard previews
+Software screenshots
+Technical workflow diagrams
+
+7. Training & Events Page
+Features:
+Upcoming workshops
+Training programs
+FDP/STTP programs
+Conferences
+Webinar registration
+Add:
+Event registration forms
+Calendar integration
+Downloadable brochures
+
+8. Contact Page
+Include:
+Contact form
+Consultancy request form
+Email
+Phone
+Office address
+Google Maps integration
+LinkedIn integration
+
+REQUIRED FEATURES
+Essential Features
+Fully mobile responsive
+SEO optimized
+Fast loading
+Secure forms
+WhatsApp contact button
+Sticky navigation
+Footer with quick links
+Dynamic content management
+Accessibility support
+Advanced Features
+Blog system
+Case studies
+Client portal
+Webinar registration
+Downloadable brochures
+Portfolio/projects section
+Search functionality
+Multi-language support ready
+Analytics integration
+
+ADMIN PANEL REQUIREMENTS
+Build an extremely user-friendly admin dashboard where the client can:
+Edit all website text
+Upload images/videos
+Add/remove pages
+Create blogs
+Manage events
+Edit menus/navigation
+Manage downloadable files
+Update SEO tags
+Edit homepage sections
+Change banners
+The admin UI must be simple enough for non-technical users.
+
+SEO REQUIREMENTS
+Include:
+Dynamic meta titles
+Meta descriptions
+Open Graph support
+Sitemap generation
+Schema markup
+Optimized URLs
+Fast Core Web Vitals
+Image optimization
+
+RESPONSIVE REQUIREMENTS
+The website must work perfectly on:
+Desktop
+Laptop
+Tablet
+Mobile phones
+Ensure:
+Mobile-first design
+Responsive typography
+Responsive grids
+Optimized menus
+Touch-friendly UI
+
+PERFORMANCE REQUIREMENTS
+Optimize for:
+Fast loading
+Lazy loading images
+CDN-ready assets
+Optimized image delivery
+Minimal JavaScript bundle
+High Lighthouse score
+
+UI/UX REQUIREMENTS
+Create:
+Smooth animations
+Professional transitions
+Clean section spacing
+Modern cards
+Interactive hover effects
+Elegant engineering-style layouts
+Avoid:
+Cluttered layouts
+Overly colorful design
+Heavy animations
+Complex admin workflows
+
+FINAL OUTPUT REQUIREMENTS
+Generate:
+Complete website structure
+All page layouts
+Reusable components
+Admin CMS structure
+Responsive design
+SEO-ready pages
+Production-ready code
+Easy deployment setup
+The final website should feel like a premium global engineering consultancy brand focused on sustainability, innovation, and industrial excellence.
+OFFICIAL BRAND IDENTITY
+Company Name:
+ SustainPro Process Solutions™
+Official Tagline:
+ Engineering a Greener Tomorrow
+Use the uploaded official registered logo throughout the website branding.
+Logo Usage Requirements:
+Use logo in navbar/header
+Use favicon generated from logo
+Use logo in footer
+Use responsive SVG/PNG optimization
+Maintain proper spacing and proportions
+Use transparent background version when possible
+Brand Style Direction:
+Corporate engineering
+Sustainable industrial innovation
+Scientific & modern
+Clean professional layouts
+
+COLOR PALETTE (Based on Logo)
+Primary Colors
+Deep Green (#148A1A)
+Professional Blue (#1E63AE)
+Secondary Colors
+White (#FFFFFF)
+Light Grey (#F4F6F8)
+Dark Charcoal (#1F2937)
+Accent Colors
+Eco Green gradients
+Soft blue highlights
+
+DESIGN LANGUAGE
+The website should visually reflect:
+Sustainability
+Industrial expertise
+Chemical/process engineering
+Research innovation
+Environmental responsibility
+Smart technology integration
+Use modern sections with:
+Rounded cards
+Subtle shadows
+Green/blue gradient highlights
+Clean scientific illustrations
+Technical iconography
+
+HERO SECTION UPDATE
+Homepage Hero
+Headline:
+ Engineering a Greener Tomorrow
+Subheadline:
+ “Advanced Chemical Engineering, Process Optimization & Sustainable Technology Solutions”
+Primary CTA:
+Explore Services
+Secondary CTA:
+Request Consultation
+Background Suggestions:
+Sustainable industrial plant visuals
+Green engineering graphics
+Process simulation overlays
+Subtle animated engineering elements
+
+LOGO HANDLING IN DEVELOPMENT
+Website should:
+Automatically optimize logo for all screen sizes
+Include retina/high-resolution support
+Use sticky responsive header
+Maintain proper contrast in dark/light backgrounds
+
+RESPONSIVE BRANDING
+Ensure the logo:
+Scales properly on mobile/tablet/desktop
+Has compact mobile navbar version
+Maintains clarity on small screens
+Supports dark mode if enabled later
+
+RECOMMENDED WEBSITE FEEL
+The final website should look similar in quality and professionalism to:
+Global engineering consultancies
+Sustainable technology firms
+Industrial innovation companies
+Advanced process engineering brands
+Style inspiration:
+Clean corporate UI
+Minimal but premium
+Modern industrial aesthetic
+Fast and elegant interactions
+
+EXTRA RECOMMENDATION
+Ask the developer or AI builder to also generate:
+Dark mode version
+Editable CMS dashboard
+Blog management system
+Service management module
+SEO management panel
+Dynamic event/workshop module
+Download center for brochures/research papers
+This logo gives the brand a strong professional identity and is well suited for:
+Corporate website
+LinkedIn branding
+Brochures
+Business presentations
+Research publications
+Industrial consultancy positioning
+
